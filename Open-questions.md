@@ -7,6 +7,7 @@
 Answered questions:
 * How to include a library by default when the package is loaded? Namely : "sp" (spDistsN1), "circStats" (rvm, rwrpcauchy), "Rcpp".
 
+> In the DESCRIPTION file :  
 > Depends: CircStats, sp  
 > Imports: Rcpp  
 > LinkingTo: Rcpp, RcppArmadillo
