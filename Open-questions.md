@@ -4,3 +4,9 @@
 * What is a meaningful way to simulate covariates? (in simData.R)
 * How to take the zero-inflation into account in the computation of allProbs?
 * Where should we write the list of supported distributions in the documentation? (to avoid writing the list in each file using those)
+
+Answered questions:
+* How to include a library by default when the package is loaded? Namely : "sp" (spDistsN1), "circStats" (rvm, rwrpcauchy), "Rcpp".
+> Depends: CircStats, sp
+> Imports: Rcpp
+> LinkingTo: Rcpp, RcppArmadillo
