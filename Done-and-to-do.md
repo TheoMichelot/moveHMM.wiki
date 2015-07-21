@@ -45,4 +45,10 @@ Computes the negative log-likelihood. Can deal with all the distributions. The f
 
 Estimates the MLE of the parameters, using nlm. Can deal with all the distributions. Option to estimate the turning angle mean.
 
-**To do** : Think carefully about the input and the output. If this is the function that the user will call, it needs to be as convenient as possible. A class moveHMM should be defined, and this function should return a moveHMM object. The class moveHMM must be designed carefully, to allow for methods such as print, plot, summary, AIC, predict... We should also think about the arguments of nlm, namely "print.level", and "iterlim".
+**To do** : Think carefully about the input and the output. If this is the function that the user will call, it needs to be as convenient as possible. 
+
+A class moveHMM should be defined, and this function should return a moveHMM object. The class moveHMM must be designed carefully, to allow for methods such as print, plot, summary, AIC, predict...
+
+We should think about the arguments of nlm, namely "print.level", and "iterlim".
+
+We must add an option to compute starting values automatically.
