@@ -35,9 +35,9 @@ Generates the time-varying transition probability matrices, from the covariates 
 
 * **allProbs**
 
-Computes the matrix of joint probabilities. Can deal with all distributions.
+Computes the matrix of joint probabilities. Can deal with all distributions. Is included optional zero-inflation for the step length distribution.
 
-**To do** : Include optional zero-inflation for the step length distribution. Consider writing it in C++.
+**To do** : Consider writing it in C++.
 
 * **nLogLike**
 
