@@ -16,6 +16,8 @@ Plots a few graphs from a moveData object : a map, and plots of the steps/angles
 
 **To do** : Think about the best way to display the information, to make it readable. The definition of moveData will depend on that.
 
+Add an argument "add", s.t. the map is added above an existing plot if set to TRUE.
+
 * **n2w**
 
 Scales the parameters to R, for unconstrained optimization. Can deal with all scales.
