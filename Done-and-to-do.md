@@ -1,8 +1,30 @@
+### General
+
+All functions are documented.
+
+The arguments are checked in the following functions : fitHMM, moveData, nLogLike, plot.moveData, prepData, simData (functions which can be called directly by the user).
+
+The simulation, preprocessing, and fitting can deal with data including only step lengths (no turning angles).
+
+Zero-inflation for the step length distribution is included as an option.
+
+Estimation of the turning angle mean is included as an option.
+
+**To do** : Change the moveData type to a data.frame, such that the model matrix can easily be defined in fitHMM (?).
+
+Write unit testing.
+
+Identify bottlenecks.
+
+
+
+### Functions
+
 * **prepData**
 
-Computes step lengths and turning angles, from coordinates. Can deal with longitude/latitude and euclidean coordinates.
+Computes step lengths and turning angles, from coordinates. Can deal with longitude/latitude and euclidean coordinates. Can deal with NULL ID (= only one animal). Checks for possibly abnormal observations, and warns the user if any are found.
 
-**To do** : Think about the output (moveData class), and how to make it as convenient as possible. Add a verification step, to warn the user of a possibly wrong observation.
+**To do** : Think about the output (moveData class), and how to make it as convenient as possible -- list or data frame?
 
 * **simData**
 
@@ -12,9 +34,9 @@ Simulates HMM observations and covariates values. Can deal with gamma, weibull, 
 
 * **plot.moveData**
 
-Plots a few graphs from a moveData object : a map, and plots of the steps/angles series. Has two options : either compact (all animals' observations at once) or not.
+Plots a few graphs from a moveData object : a map, plots of the steps/angles series, and histograms of steps/angles. Has two options : either compact (all animals' observations at once on the map) or not.
 
-**To do** : Think about the best way to display the information, to make it readable. The definition of moveData will depend on that.
+**To do** : Replace the histogram of angles by a rose plot or other circular density plot.
 
 Add an argument "add", s.t. the map is added above an existing plot if set to TRUE.
 
@@ -31,13 +53,13 @@ Scales the parameters back to their natural interval. Can deal with all scales.
 
 Generates the time-varying transition probability matrices, from the covariates values and the regression coefficients. The computation is vectorized.
 
-**To do** : Consider a declaration using a formula and data. What are the pros and cons? Consider writing it in C++.
+**To do** : Write it in C++!
 
 * **allProbs**
 
 Computes the matrix of joint probabilities. Can deal with all distributions. Is included optional zero-inflation for the step length distribution.
 
-**To do** : Consider writing it in C++.
+**To do** : Consider writing it in C++ (parts of it?)
 
 * **nLogLike**
 
@@ -54,3 +76,5 @@ A class moveHMM should be defined, and this function should return a moveHMM obj
 We should think about the arguments of nlm, namely "print.level", and "iterlim".
 
 We must add an option to compute starting values automatically.
+
+We must add the formula of the model in the list of arguments.
