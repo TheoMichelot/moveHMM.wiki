@@ -1,0 +1,1 @@
+* Generic function overloading doesn't seem to be the way to go (devtools gives a warning + moveData uses dataframe plot instead of moveData plot ...)
