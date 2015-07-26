@@ -1,4 +1,4 @@
-Profiling of a call to fitHMM on simulated data, with 5 animals (between 500 and 1500 observations each), 2 states and 2 covariates (run on my crappy laptop).
+Profiling of a call to fitHMM on simulated data, with 5 animals (between 500 and 1500 observations each), 2 states and 3 covariates.
 
 * **by.total**
 
