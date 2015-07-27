@@ -6,16 +6,18 @@ The arguments are checked in the following functions : fitHMM, moveData, nLogLik
 
 The simulation, preprocessing, and fitting can deal with data including only step lengths (no turning angles).
 
-Zero-inflation for the step length distribution is included as an option.
+A formula can be specified for the covariates.
 
-Estimation of the turning angle mean is included as an option.
+Are included : gamma, weibull, exponential, von Mises, and wrapped Cauchy distributions, as well as zero-inflation (for the step length).
 
-**To do** : Change the moveData type to a data.frame, such that the model matrix can easily be defined in fitHMM (?).
 
-Write unit testing.
+**To do** : Write unit testing.
 
 Identify bottlenecks.
 
+Find out why estimation of angle mean does not work.
+
+Add an option to compute starting values automatically.
 
 
 ### Functions
@@ -24,7 +26,8 @@ Identify bottlenecks.
 
 Computes step lengths and turning angles, from coordinates. Can deal with longitude/latitude and euclidean coordinates. Can deal with NULL ID (= only one animal). Checks for possibly abnormal observations, and warns the user if any are found.
 
-**To do** : Think about the output (moveData class), and how to make it as convenient as possible -- list or data frame?
+**To do** : Think about the output (moveData class), and how to make it as convenient as possible.
+
 
 * **simData**
 
@@ -51,9 +54,7 @@ Scales the parameters back to their natural interval. Can deal with all scales.
 
 * **trMatrix**
 
-Generates the time-varying transition probability matrices, from the covariates values and the regression coefficients. The computation is vectorized.
-
-**To do** : Write it in C++!
+Generates the time-varying transition probability matrices, from the covariates values and the regression coefficients. Written in C++.
 
 * **allProbs**
 
@@ -74,7 +75,3 @@ Estimates the MLE of the parameters, using nlm. Can deal with all the distributi
 A class moveHMM should be defined, and this function should return a moveHMM object. The class moveHMM must be designed carefully, to allow for methods such as print, plot, summary, AIC, predict...
 
 We should think about the arguments of nlm, namely "print.level", and "iterlim".
-
-We must add an option to compute starting values automatically.
-
-We must add the formula of the model in the list of arguments.
