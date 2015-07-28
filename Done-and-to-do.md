@@ -22,6 +22,12 @@ Add an option to compute starting values automatically.
 
 ### Functions
 
+* **viterbi**
+
+Computes the most probable states sequence.
+
+** To do ** : make sure it works with angleDist=="NULL", and include zero inflation.
+
 * **prepData**
 
 Computes step lengths and turning angles, from coordinates. Can deal with longitude/latitude and euclidean coordinates. Can deal with NULL ID (= only one animal). Checks for possibly abnormal observations, and warns the user if any are found.
