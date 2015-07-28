@@ -3,3 +3,5 @@
 * Where should we write the list of supported distributions? (to avoid writing them in each file's documentation)
 
 * How to simulate initial values for the parameters?
+
+* Is there a way to prevent nlm's warnings? (NA/Inf replaced by maximum positive value)
