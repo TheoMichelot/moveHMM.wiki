@@ -26,7 +26,7 @@ Add an option to compute starting values automatically.
 
 Computes the most probable states sequence.
 
-** To do ** : make sure it works with angleDist=="NULL", and include zero inflation.
+**To do** : make sure it works with angleDist=="NULL", and include zero inflation.
 
 * **prepData**
 
