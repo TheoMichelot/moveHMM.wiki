@@ -10,15 +10,16 @@ A formula can be specified for the covariates.
 
 Are included : gamma, weibull, exponential, von Mises, and wrapped Cauchy distributions, as well as zero-inflation (for the step length).
 
+Unit testing is implemented for all functions.
 
-**To do** : Write unit testing.
 
-Identify bottlenecks.
+**To do** : Identify bottlenecks.
 
 Find out why estimation of angle mean does not work.
 
 Add an option to compute starting values automatically.
 
+Think about a better way to store the examples data, to make them shorter and clearer.
 
 ### Functions
 
