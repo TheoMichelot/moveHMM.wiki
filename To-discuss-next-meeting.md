@@ -7,3 +7,5 @@
 * Is there a way to prevent nlm's warnings? (NA/Inf replaced by maximum positive value)
 
 * How to check abnormal values in the data? 4*sd doesn't seem so relevant ...
+
+* Do we want the package to be easily extended to other distributions?
