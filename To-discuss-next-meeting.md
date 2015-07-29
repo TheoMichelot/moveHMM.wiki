@@ -8,4 +8,4 @@
 
 * How to check abnormal values in the data? 4*sd doesn't seem so relevant ...
 
-* Do we want the package to be easily extended to other distributions?
+* Do we want the package to be easily extendable to other distributions?
