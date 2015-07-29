@@ -5,3 +5,5 @@
 * How to simulate initial values for the parameters?
 
 * Is there a way to prevent nlm's warnings? (NA/Inf replaced by maximum positive value)
+
+* How to check abnormal values in the data? 4*sd doesn't seem so relevant ...
