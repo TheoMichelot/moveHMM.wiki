@@ -2,6 +2,8 @@ This is **after** implementing the computation of the transition matrix in C++.
 
 Profiling of a call to fitHMM on simulated data, with 5 animals (between 500 and 1500 observations each), 2 states and 3 covariates.
 
+(here run on my laptop ; about twice quicker on one of CREEM's computers)
+
 * **by.total**
 
 |                        | total.time| total.pct| self.time| self.pct|
