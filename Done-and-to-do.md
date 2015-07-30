@@ -12,14 +12,14 @@ Are included : gamma, weibull, exponential, von Mises, and wrapped Cauchy distri
 
 Unit testing is implemented for all functions.
 
+Some simulated data and results are stored in data/example.RData, and loaded from each function's documentation and tests (this makes the examples much shorter and avoid repetition).
+
 
 **To do** : Identify bottlenecks.
 
 Find out why estimation of angle mean does not work.
 
 Add an option to compute starting values automatically.
-
-Think about a better way to store the examples data, to make them shorter and clearer.
 
 ### Functions
 
