@@ -10,12 +10,14 @@ A formula can be specified for the covariates.
 
 Are included : gamma, weibull, exponential, von Mises, and wrapped Cauchy distributions, as well as zero-inflation (for the step length).
 
-Unit testing is implemented for all functions.
+Unit testing is implemented for most functions.
 
 Some simulated data and results are stored in data/example.RData, and loaded from each function's documentation and tests (this makes the examples much shorter and avoid repetition).
 
 
-**To do** : Identify bottlenecks.
+**To do** : Write unit testing for nLogLike_rcpp and allProbs_rcpp.
+
+Identify bottlenecks.
 
 Find out why estimation of angle mean does not work.
 
