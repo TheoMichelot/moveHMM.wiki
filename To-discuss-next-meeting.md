@@ -13,3 +13,5 @@
 * Parallelize the code?
 
 * Which map packages are used for this kind of study? (to adapt plot.moveData)
+
+* Is there a convention in R for the value of a string to indicate NULL? ("n"?)
