@@ -1,4 +1,4 @@
-* Generic function overloading doesn't seem to be the way to go (devtools gives a warning + moveData uses dataframe plot instead of moveData plot ...)
+* Generic function overloading doesn't seem to be the way to go (devtools gives a warning + plot.moveData uses dataframe plot instead of moveData plot ...)
 
 * Where should we write the list of supported distributions? (to avoid writing them in each file's documentation)
 
