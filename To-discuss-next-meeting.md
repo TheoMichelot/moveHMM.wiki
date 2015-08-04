@@ -11,3 +11,5 @@
 * Do we want the package to be easily extendible to other distributions?
 
 * Parallelize the code?
+
+* Which map packages are used for this kind of study? (to adapt plot.moveData)
