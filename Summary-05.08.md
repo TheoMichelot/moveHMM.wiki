@@ -10,9 +10,9 @@
 
 * The examples duration should really be kept to a minimum.
 
-* Keep the *S3 classes* system, setting our class as default to use for generic methods.
+* Keep the **S3 classes** system, setting our class as default to use for generic methods.
 
-* Include a "verbose" argument to the fitting function, which defines the output of nlm (print.level).
+* Include a **"verbose"** argument to the fitting function, which defines the output of nlm (print.level).
 
 * Hide **nlm warnings**, but return an error code, s.t. it returns different values if a) there is no warning, b) there are only "NA/Inf replaced by maximum value", and c) there are other warnings.
 
