@@ -19,3 +19,7 @@
 * Start writing an **enhancements list** with features that we want to keep for the second round.
 
 * We need **real data** to analyse, possibly big data to demonstrate the package's speed. Movebank?
+
+* No need to include input data check for **outliers**, the plot is enough.
+
+* Add a **verification step** for the data provided in fitHMM : is it within the bounds? 
