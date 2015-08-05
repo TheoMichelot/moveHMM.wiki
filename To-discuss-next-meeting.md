@@ -2,9 +2,9 @@
 
 * Where should we write the list of supported distributions? (to avoid writing them in each file's documentation)
 
-* How to simulate initial values for the parameters?
-
 * Is there a way to prevent nlm's warnings? (NA/Inf replaced by maximum positive value)
+
+* What options to choose for nlm? What kind of output do we want (if any) during the optimization?
 
 * How to check abnormal values in the data? 4*sd doesn't seem so relevant ...
 
