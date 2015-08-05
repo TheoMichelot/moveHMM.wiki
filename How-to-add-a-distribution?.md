@@ -61,3 +61,7 @@ The list of supported distributions is specified in the argument list of the fun
 When a new distribution is added, its name must then be added to those lists, e.g.
 
 `stepDist=c("gamma","weibull","lnorm","exp")`
+
+__5. Build the package__
+
+The C++ code needs to be compiled, and the package re-built, in order to include the changes above. To do this, ...
