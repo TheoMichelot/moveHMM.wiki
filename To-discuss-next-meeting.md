@@ -17,3 +17,5 @@
 * Is there a convention in R for the value of a string to indicate NULL? ("n"?)
 
 * What should the user-called functions look like? Are prepData and fitHMM good choices as they stand?
+
+* Is it a good idea to use exampe.RData?
