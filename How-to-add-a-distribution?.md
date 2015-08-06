@@ -1,4 +1,4 @@
-If the distribution that you need to model the step length or the turning angle, here are the steps to follow in order to add it in the package. We assume that the density and the random generation functions of the distribution already exist in R.
+If the distribution that you need to model the step length or the turning angle is not included in the package, here are the steps to follow in order to add it in the package. We assume that the density and the random generation functions of the distribution already exist in R.
 
 We take the log-normal distribution for the step length as an example.
 
