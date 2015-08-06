@@ -64,4 +64,8 @@ When a new distribution is added, its name must then be added to those lists, e.
 
 __5. Build the package__
 
-The C++ code needs to be compiled, and the package re-built, in order to include the changes above. To do this, ...
+The C++ code needs to be compiled, and the package re-built, in order to include the changes above. To do this on Linux in command line, type : 
+
+`R CMD INSTALL --no-mutiarch --with-keep.source path/to/package/moveHMM`
+
+(where the path to the package could be e.g. `~/R/x86_64-pc-linux-gnu-library/3.1/`).
