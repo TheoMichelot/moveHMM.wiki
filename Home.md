@@ -1,5 +1,3 @@
 ### Wiki of the package moveHMM
 
-* summaries of meetings
-* various questions and suggestions to ponder
-* timelines ...
+Refer to the list of article on the left.
