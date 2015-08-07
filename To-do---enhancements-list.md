@@ -1,6 +1,4 @@
-Here are listed the enhancements that we could include to the package at some point.
-
-__The sooner, the better__
+__To do__
 
 * Make sure that viterbi works with angleDist=="none", or with zero-inflation.
 
@@ -14,6 +12,6 @@ __The sooner, the better__
 
 * Include moveHMM functions : print, summary, AIC...
 
-__Not in the first round__
+__Possible enhancements__
 
 * Parallelize the C++ code.
