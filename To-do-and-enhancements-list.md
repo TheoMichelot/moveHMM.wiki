@@ -8,6 +8,10 @@ __To do__
 
 * Include moveHMM functions : print, summary, AIC...
 
+* Include a "stationary" option to fitHMM (is the initial distribution estimated?)
+
+* Change parametrization of angle distribution when angleMean is not estimated.
+
 __Possible enhancements__
 
 * Parallelize the C++ code.
