@@ -31,7 +31,7 @@ Unit testing is included, using the package `testthat`. Its main purpose is to c
   - the function's output has the right format, or the right value;
   - special/extreme cases work as expected...
 
-Unit tests are based on the object `data/example.RData`.
+Unit tests are saved in `tests/testthat`, and based on the object `data/example.RData`.
 
 __IMPLEMENTATION DETAILS__
 
