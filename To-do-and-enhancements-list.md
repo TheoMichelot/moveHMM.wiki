@@ -2,8 +2,6 @@ __To do__
 
 * Make sure that viterbi works with angleDist=="none", or with zero-inflation.
 
-* Write documentation and unit tests for Rcpp functions.
-
 * Simulate covariate values in a better way in simData.
 
 * Replace the histograms of angle distributions by rose plots or circular densities plots.
