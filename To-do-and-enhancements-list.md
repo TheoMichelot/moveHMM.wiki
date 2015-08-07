@@ -4,8 +4,6 @@ __To do__
 
 * Write documentation and unit tests for Rcpp functions.
 
-* Take care of missing covariate values.
-
 * Simulate covariate values in a better way in simData.
 
 * Replace the histograms of angle distributions by rose plots or circular densities plots.
