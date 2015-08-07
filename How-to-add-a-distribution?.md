@@ -54,9 +54,9 @@ You need to add a block, either for `stepDist` or `angleDist`, which gives this 
         parNames <- c("location","scale")
     }
 
-__4. fitHMM.R, simData.R,...__
+__4. fitHMM.R, simData.R, nLogLike.R__
 
-The list of supported distributions is specified in the argument list of the functions `fitHMM` (`R/fitHMM.R`) and `simData` (`R/simData.R`), in order to check that the user's input is correct.
+The list of supported distributions is specified in the argument list of the functions `fitHMM` (`R/fitHMM.R`), `nLogLike` (`R/nLogLike.R`), and `simData` (`R/simData.R`), in order to check that the user's input is correct.
 
 When a new distribution is added, its name must then be added to those lists, e.g.
 
