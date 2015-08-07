@@ -8,6 +8,12 @@ __The sooner, the better__
 
 * Take care of missing covariate values.
 
+* Simulate covariate values in a better way in simData.
+
+* Replace the histograms of angle distributions by rose plots or circular densities plots.
+
+* Include moveHMM functions : print, summary, AIC...
+
 __Not in the first round__
 
 * Parallelize the C++ code.
