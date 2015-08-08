@@ -11,6 +11,7 @@ __USER EXPERIENCE__
   - option to estimate the angle mean;
   - option to only consider step lengths;
   - formula for the link between transition probabilities and covariates;
+  - option to consider the initial distribution as the stationary distribution (if no covariates).
 
 This returns an object of class moveHMM (which is a list).
 
