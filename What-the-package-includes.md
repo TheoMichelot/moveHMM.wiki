@@ -19,6 +19,12 @@ This returns an object of class moveHMM (which is a list).
 
 * Model visualization. The function `plot.moveHMM` displays a map of the observations, coloured by states, as well as plots of the estimated density functions. It also plots the transition probabilities as functions of each covariate.
 
+* Model decoding.
+  - `viterbi` returns the sequence of most probable states;
+  - `lalpha` and `lbeta` return respectively the forward and backward probabilities;
+  - `stateProbs` returns the probabilities of each state for each observation;
+  - `pseudoRes` returns the pseudo-residuals for the steps and angles.
+
 __DOCUMENTATION__
 
 * All R functions are documented.
