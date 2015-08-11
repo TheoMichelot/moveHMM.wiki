@@ -1,10 +1,14 @@
 __To do__
 
-* Make sure that viterbi works with angleDist=="none", or with zero-inflation.
-
 * Simulate covariate values in a better way in simData.
 
-* Include moveHMM functions : print, summary, AIC...
+* Compute confidence intervals.
+
+* Fix the plotting functions in the case angleDist="none".
+
+* Adapt the plotting if there is zero-inflation.
+
+* Add a unit test for fitHMM with angleDist="none" and zero-inflation.
 
 __Possible enhancements__
 
