@@ -4,8 +4,6 @@ __To do__
 
 * Compute confidence intervals.
 
-* Adapt the plotting if there is zero-inflation.
-
 * Add a unit test for fitHMM with angleDist="none" and zero-inflation.
 
 __Possible enhancements__
