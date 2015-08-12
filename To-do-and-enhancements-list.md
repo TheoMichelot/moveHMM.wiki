@@ -4,8 +4,6 @@ __To do__
 
 * Compute confidence intervals.
 
-* Add a unit test for fitHMM with angleDist="none" and zero-inflation.
-
 __Possible enhancements__
 
 * Parallelize the C++ code.
