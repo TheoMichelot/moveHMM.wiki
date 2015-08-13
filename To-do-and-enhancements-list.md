@@ -6,6 +6,8 @@ __To do__
 
 * Find a way to plot the decoded model (add parameter to include states probs + confidence intervals + ...).
 
+* Allow for missing data!
+
 __Possible enhancements__
 
 * Parallelize the C++ code.
