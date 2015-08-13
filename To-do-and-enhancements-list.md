@@ -10,4 +10,6 @@ __Possible enhancements__
 
 * Replace the histograms of angle distributions by rose plots or circular densities plots.
 
-* Include an "add" option to plot.moveData.
+* Include more graphical parameters, e.g.
+  - an "add" option to plot.moveData;
+  - more flexible xlim/ylim options;
