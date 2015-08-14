@@ -1,12 +1,34 @@
 __To do__
 
-* Simulate covariate values in a better way in simData.
+* Syntax check : 
+  - explicit variables names;
+  - homogeneous notations;
+  - homogeneous/clear indentation;
+  - explicit indices names;
+  - put spaces around most binary operators, and before opening bracket (except function call);
+
+* Functions definition check : 
+  - homogeneous arguments order;
+  - relevant and consistent default values for arguments;
+
+* Documentation check : 
+  - describe each function in more detail;
+  - add examples to all user functions (plot...);
+  - argument description homogeneity;
+  - arguments order;
+
+* Comments check : 
+  - add comments to the C++ code, to present each function quickly;
+  - add comments to any non-trivial pieces of code;
+
+* Installation tests : 
+  - try to install from scratch using command line in Linux;
+  - try to install from scratch using ??? in Windows;
+  - run R CMD check on Arch, Ubuntu, Windows, ...
 
 * Compute confidence intervals.
 
 * Find a way to plot the decoded model (add parameter to include states probs + confidence intervals + ...).
-
-* Allow for missing data!
 
 __Possible enhancements__
 
