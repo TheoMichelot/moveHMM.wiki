@@ -26,10 +26,6 @@ __To do__
   - try to install from scratch using ??? in Windows;
   - run R CMD check on Arch, Ubuntu, Windows, ...
 
-* Adapt pseudoRes to case stepDist="none".
-
-* Remove useless parts from simData.
-
 * Compute confidence intervals.
 
 * Find a way to plot the decoded model (add parameter to include states probs + confidence intervals + ...).
