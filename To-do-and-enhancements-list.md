@@ -1,5 +1,7 @@
 __To do__
 
+* More precise error messages if wrong number of parameters in fitHMM (and simData?).
+
 * Syntax check : 
   - explicit variables names;
   - homogeneous notations;
