@@ -47,3 +47,4 @@ __Possible enhancements__
 * Include more graphical parameters, e.g.
   - an "add" option to plot.moveData;
   - more flexible xlim/ylim options;
+  - possibility to pass a palette as argument, to determine the different colors used.
