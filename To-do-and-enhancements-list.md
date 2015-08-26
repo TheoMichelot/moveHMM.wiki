@@ -1,5 +1,13 @@
 __To do__
 
+* Explicitly state :
+  - how the covariates are linked to the beta matrix; (vignette)
+  - that the Gamma distribution expects mean, sd; (doc+vignette)
+  - what parameters each distribution expects; (doc+vignette)
+  - when zero-inflation should be included; (vignette)
+  - when stationarity should (or should *not*) be included; (vignette)
+  - which optimizer is used, and with which options; (vignette)
+
 * Syntax check : 
   - explicit variables names;
   - homogeneous notations;
