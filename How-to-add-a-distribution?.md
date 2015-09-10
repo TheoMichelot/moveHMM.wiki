@@ -1,6 +1,10 @@
-If the distribution that you need to model the step length or the turning angle is not included in the package, here are the steps to follow in order to add it in the package. We assume that the density and the random generation functions of the distribution already exist in R.
+If the distribution that you need to model the step lengths or the turning angles is not included in the package, here are the steps to follow in order to add it in the package. We assume that the density and the random generation functions of the distribution already exist in R.
 
 We take the log-normal distribution for the step length as an example.
+
+__0. Downloading the code__
+
+First, you need to download the archive of the source of the package, [here](http://github.com/TheoMichelot/moveHMM/archive/master.zip), and extract it.
 
 __1. densities.hpp__
 
@@ -10,21 +14,23 @@ Note that distributions with more than two parameters are not currently supporte
 
 The C++ implementation of `dlnorm` is :
 
+    // [[Rcpp::export]]
     arma::colvec dlnorm_rcpp(NumericVector x, double meanlog, double sdlog)
     {
         arma::colvec res(x.size());
 
         for(int i=0;i<x.size();i++) {
-    	    res(i) = R::dlnorm(x(i),meanlog,sdlog,0);
-	    if(R_IsNA(res(i))) res(i) = 1;
+	    res(i) = R::dlnorm(x(i),meanlog,sdlog,0);
+            if(!arma::is_finite(x(i)))
+                res(i) = 1; // if missing observation
         }
 
         return res;
     }
 
-Note that we use the function `R::dlnorm`, which is included in Rcpp. A list of the distributions available in Rcpp is available at http://dirk.eddelbuettel.com/code/rcpp/html/Rmath_8h_source.html.
+Note that we use the function `R::dlnorm`, which is included in Rcpp. A list of the distributions available in Rcpp is available in [this file](http://dirk.eddelbuettel.com/code/rcpp/html/Rmath_8h_source.html).
 
-It is important to take the possible NAs into account, as they would likely yield unwanted results.
+It is important to take the possible NAs into account, as they would likely yield unwanted results. Besides, the first line, `// [[Rcpp::export]]`, is necessary for the function to be exported by Rcpp.
 
 __2. nLogLike.cpp__
 
