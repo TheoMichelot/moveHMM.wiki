@@ -72,6 +72,6 @@ __5. Build the package__
 
 The C++ code needs to be compiled, and the package re-installed, in order to include the changes above. To do this on Linux in command line, type : 
 
-`R CMD INSTALL path/to/package/moveHMM`
+`R CMD INSTALL path/to/package/moveHMM-master`
 
-(where `moveHMM` is the directory in which you extracted the code).
+(where `moveHMM-master` is the directory in which you extracted the code).
