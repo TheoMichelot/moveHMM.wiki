@@ -1,3 +1,3 @@
 ### Wiki of the package moveHMM
 
-Refer to the list of articles on the right.
+*  [How to add a distribution](https://github.com/TheoMichelot/moveHMM/wiki/How-to-add-a-distribution%3F)
