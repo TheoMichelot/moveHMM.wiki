@@ -36,7 +36,7 @@ To include a new distribution, add a new line to this object (`funMap`), e.g.
 
 to associate the distribution "lnorm" to the density function `dlnorm_rcpp`.
 
-Note that the distribution's name must be recognizable by R, and should be the name of the associated R functions, without their first letter, e.g. the distribution `lnorm` associated with the R functions `dlnorm` or `rlnorm`.
+Note that the distribution's name must be recognizable by R, and should be the name of the associated R function, without their first letter, e.g. the distribution `lnorm` associated with the R functions `dlnorm`.
 
 __3. parDef.R__
 
