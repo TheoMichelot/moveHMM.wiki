@@ -20,7 +20,7 @@ The C++ implementation of `dlnorm` is :
         arma::colvec res(x.size());
 
         for(int i=0;i<x.size();i++) {
-	    res(i) = R::dlnorm(x(i),meanlog,sdlog,0);
+            res(i) = R::dlnorm(x(i),meanlog,sdlog,0);
             if(!arma::is_finite(x(i)))
                 res(i) = 1; // if missing observation
         }
