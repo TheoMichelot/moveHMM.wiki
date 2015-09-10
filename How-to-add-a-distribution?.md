@@ -46,7 +46,7 @@ Note that the distribution's name must be recognizable by R, and should be the n
 
 __3. parDef.R__
 
-The function `parDef`, in `R/parDef.R`, generates some generation about the model parameters, depending on the distributions used. Namely, it associates a distribution with three characteristics : the number of parameters, the bounds of the parameters (needed for the optimization), and the names of the parameters (optional, for output).
+The function `parDef`, in `R/parDef.R`, generates some information about the model parameters, depending on the distribution used. Namely, it associates a distribution with three characteristics : the number of parameters, the bounds of the parameters (needed for the optimization), and the names of the parameters (for output).
 
 You need to add a block, either for `stepDist` or `angleDist`, which gives this information. For `lnorm`, the following block is included in `stepDist` : 
 
@@ -70,8 +70,8 @@ When a new distribution is added, its name must then be added to those lists, e.
 
 __5. Build the package__
 
-The C++ code needs to be compiled, and the package re-built, in order to include the changes above. To do this on Linux in command line, type : 
+The C++ code needs to be compiled, and the package re-installed, in order to include the changes above. To do this on Linux in command line, type : 
 
-`R CMD INSTALL --no-mutiarch --with-keep.source path/to/package/moveHMM`
+`R CMD INSTALL path/to/package/moveHMM`
 
-(where the path to the package could be e.g. `~/R/x86_64-pc-linux-gnu-library/3.1/`).
+(where `moveHMM` is the directory in which you extracted the code).
