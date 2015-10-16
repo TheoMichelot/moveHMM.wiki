@@ -1,4 +1,4 @@
-This is the code which can be used to reproduce the elks' example described in the package's vignette.
+This code can be used to reproduce the elks' example described in the package's vignette.
 
 ``` R
 # load package
