@@ -50,16 +50,17 @@ __3. parDef.R__
 The function `parDef`, in `R/parDef.R`, generates some information about the model parameters, depending on the distribution used. Namely, it associates a distribution with three characteristics : the number of parameters, the bounds of the parameters (needed for the optimization), and the names of the parameters (for output).
 
 You need to add a block, either for `stepDist` or `angleDist`, which gives this information. For `lnorm`, the following block is included in `stepDist` : 
-
-    "lnorm"={
-        # number of parameters (here, 2)
-        parSize[1] <- 2 
-        # parameters bounds ((-Inf,Inf) for the location, and (0,Inf) for the scale)
-        stepBounds <- matrix(c(rep(c(-Inf,Inf),nbStates),rep(c(0,Inf),nbStates)),
-                                ncol=2,byrow=TRUE)
-        # parameters names
-        parNames <- c("location","scale")
-    }
+``` R
+"lnorm"={
+    # number of parameters (here, 2)
+    parSize[1] <- 2 
+    # parameters bounds ((-Inf,Inf) for the location, and (0,Inf) for the scale)
+    stepBounds <- matrix(c(rep(c(-Inf,Inf),nbStates),rep(c(0,Inf),nbStates)),
+                         ncol=2,byrow=TRUE)
+    # parameters names
+    parNames <- c("location","scale")
+}
+```
 
 __4. fitHMM.R, simData.R, nLogLike.R__
 
