@@ -13,21 +13,21 @@ Add the density function of the new distribution in the file `src/densities.hpp`
 Note that distributions with more than two parameters are not currently supported. If the distribution only has one parameter, set a default value for the second one (see e.g. `dexp_rcpp`).
 
 The C++ implementation of `dlnorm` is :
-
-    // [[Rcpp::export]]
-    arma::colvec dlnorm_rcpp(NumericVector x, double meanlog, double sdlog)
-    {
-        arma::colvec res(x.size());
+``` C++
+// [[Rcpp::export]]
+arma::colvec dlnorm_rcpp(NumericVector x, double meanlog, double sdlog)
+{
+    arma::colvec res(x.size());
   
-        for(int i=0;i<x.size();i++) {
-            if(!arma::is_finite(x(i)))
-                res(i) = 1; // if missing observation
-            else
-                res(i) = R::dlnorm(x(i),meanlog,sdlog,0);
-        }
-  
-        return res;
+    for(int i=0;i<x.size();i++) {
+        if(!arma::is_finite(x(i)))
+            res(i) = 1; // if missing observation
+        else
+            res(i) = R::dlnorm(x(i),meanlog,sdlog,0);
     }
+    return res;
+}
+```
 
 Note that we use the function `R::dlnorm`, which is included in Rcpp. A list of the distributions available in Rcpp is available in [this file](http://dirk.eddelbuettel.com/code/rcpp/html/Rmath_8h_source.html).
 
