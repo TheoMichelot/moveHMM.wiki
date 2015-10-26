@@ -1,4 +1,4 @@
-If you are using the package **moveHMM**, we are very interested by your feedback.
+If you are using the package **moveHMM**, we are very interested in your feedback.
 
 Most importantly:
  - Did you encounter an unexpected error?
