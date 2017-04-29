@@ -1,16 +1,13 @@
-This code can be used to reproduce the elks' example described in the package's vignette.
+This code can be used to reproduce the elk example described in the vignette.
 
 ``` R
 # load package
 library(moveHMM)
 
 # read data from URL
-trackData <- read.table("http://www.esapubs.org/archive/ecol/E085/072/elk_data.txt",
-                        sep="\t",header=TRUE)[(1:735),c(1,2,3,7)]
+trackData <- elk_data
 
 # format data
-colnames(trackData)[1] <- "ID"
-colnames(trackData)[4] <- "dist_water"
 trackData$Easting <- trackData$Easting/1000
 trackData$Northing <- trackData$Northing/1000
 
