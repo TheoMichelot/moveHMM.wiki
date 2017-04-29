@@ -1,6 +1,6 @@
 ### Wiki of the package moveHMM
 
-* [Example code: the elks' data](https://github.com/TheoMichelot/moveHMM/wiki/Example-code:-the-elks'-data)
+* [Example code: the elk data](https://github.com/TheoMichelot/moveHMM/wiki/Example-code:-the-elks'-data)
 
 * [Give us your feedback](https://github.com/TheoMichelot/moveHMM/wiki/Feedback-appreciated!)
 
